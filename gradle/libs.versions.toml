@@ -11,10 +11,8 @@ androidxTestJunit = "1.2.1"
 orgJson = "20240303"
 oboe = "1.9.3"
 onnxruntime = "1.31.1"
-playServicesAds = "25.5.0"
 
 [libraries]
-play-services-ads = { group = "com.google.android.gms", name = "play-services-ads", version.ref = "playServicesAds" }
 oboe = { group = "com.google.oboe", name = "oboe", version.ref = "oboe" }
 onnxruntime-android = { group = "com.microsoft.onnxruntime", name = "onnxruntime-android", version.ref = "onnxruntime" }
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }

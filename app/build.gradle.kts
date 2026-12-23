@@ -24,17 +24,6 @@ android {
         // Testes no aparelho (androidTest): a análise de estrutura com os modelos do APK.
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
-        // Anúncio de abertura (Etapa 5.1). Por padrão usa os IDs de TESTE do Google (anúncio com a
-        // etiqueta "Test Ad"): clicar em anúncio real do próprio app pode bloquear a conta do AdMob.
-        // Os IDs reais só entram com: ./gradlew bundleRelease -PanunciosReais -PadmobAppId=... -PadmobAdUnitId=...
-        val realAds = project.hasProperty("anunciosReais")
-        manifestPlaceholders["admobAppId"] =
-            if (realAds) (project.property("admobAppId") as String) else "ca-app-pub-3940256099942544~3347511713"
-        buildConfigField(
-            "String", "OPEN_AD_UNIT_ID",
-            if (realAds) "\"${project.property("admobAdUnitId")}\"" else "\"ca-app-pub-3940256099942544/9257395921\"",
-        )
-
         ndk {
             // armeabi-v7a: Galaxy Tab A (SM-T510) é 32 bits. x86_64: emuladores.
             abiFilters += listOf("armeabi-v7a", "arm64-v8a", "x86_64")
@@ -120,7 +109,6 @@ android {
 dependencies {
     implementation(libs.oboe)
     implementation(libs.onnxruntime.android)
-    implementation(libs.play.services.ads)
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
     implementation(libs.androidx.lifecycle.runtime.compose)

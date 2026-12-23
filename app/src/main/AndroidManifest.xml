@@ -41,12 +41,6 @@
             </intent-filter>
         </activity>
 
-        <!-- ID do app no AdMob (Etapa 5.1); vem do build.gradle (teste ou real). O anúncio também usa
-             a permissão INTERNET declarada acima. -->
-        <meta-data
-            android:name="com.google.android.gms.ads.APPLICATION_ID"
-            android:value="${admobAppId}" />
-
         <service
             android:name=".playback.PlaybackService"
             android:exported="false"

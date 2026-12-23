@@ -41,9 +41,6 @@ val androidOnly = listOf(
     "com/matheus/trakvion/ui/PhoneScale.kt",
     "com/matheus/trakvion/ui/TrakvionApp.kt",
     "com/matheus/trakvion/ui/session/SessionViewModelFactory.kt",
-    // Anúncio de abertura (AdMob): só no Android.
-    "com/matheus/trakvion/ads/OpenAdController.kt",
-    "com/matheus/trakvion/ads/OpenAdSplash.kt",
 )
 
 val generatedR = layout.buildDirectory.dir("generated/androidR")

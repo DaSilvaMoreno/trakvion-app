@@ -98,9 +98,6 @@ class TrakvionApplication : Application() {
         ) { playback.setOutputDevice(it) }
     }
 
-    /** Anúncio de abertura (Etapa 5.1): um por processo, com as regras de OpenAdPolicy. */
-    val openAd: com.matheus.trakvion.ads.OpenAdController by lazy { com.matheus.trakvion.ads.OpenAdController(this) }
-
     /** Pedal MIDI (Etapa 4.15): conexão, comandos aprendidos e ações pedidas. */
     val midi: MidiController by lazy { MidiController(this, SharedMidiPreferences(this)) }
 
