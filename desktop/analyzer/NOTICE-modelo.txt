@@ -1,0 +1,8 @@
+Modelo de estrutura: All-In-One (allin1 1.1.0), Taejun Kim e Juhan Nam, "All-In-One Metrical and Functional
+Structure Analysis with Neighborhood Attentions on Demixed Audio" (WASPAA 2023).
+- Código: licença MIT (LICENSE-allin1.txt).
+- Pesos: repositório taejunkim/allinone no Hugging Face, marcado como licença MIT (a página do modelo não tem
+  texto próprio). Usados os 8 modelos "harmonix-fold0..7" (ensemble "harmonix-all"), exportados para ONNX.
+- Dados de treino: anotações do Harmonix Set (Oriol Nieto et al., 2019; licença MIT). O áudio de treino é de
+  músicas comerciais e não é distribuído com o modelo.
+- A camada de atenção do allin1 (models/dinat.py) é adaptada do Hugging Face Transformers (Apache-2.0).

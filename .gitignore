@@ -1,0 +1,20 @@
+*.iml
+.gradle/
+.kotlin/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+# Modelo da separação por IA (~90 MB): gerado, não vai para o Git.
+/app/separator-model/
+# Modelo da análise de estrutura (~26 MB): gerado, não vai para o Git.
+/app/analyzer-model/
+# Leitura da voz guia: código do whisper.cpp e modelos (fetch-whisper.ps1), fora do Git.
+/app/src/main/cpp/third_party/whisper.cpp/
+/desktop/guide/modelos/
+# Modelos da leitura da voz guia no Android (~83 MB): copiados de desktop/guide/modelos, fora do Git.
+/app/guide-model/

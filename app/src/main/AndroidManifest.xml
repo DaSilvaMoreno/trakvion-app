@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Nenhuma permissão de armazenamento: a seleção de arquivos usa o Storage Access Framework,
+     que concede acesso apenas ao documento escolhido pelo usuário. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Reprodução com a tela minimizada ou bloqueada (PlaybackService). O tipo mediaPlayback
+         exige a permissão específica a partir do Android 14. A notificação é de MediaSession,
+         dispensada da permissão de notificações no Android 13+. -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+    <!-- Pedal MIDI (Etapa 4.15): opcional; sem MIDI o app funciona igual. -->
+    <uses-feature android:name="android.software.midi" android:required="false" />
+    <!-- Pedal Bluetooth (Etapa 4.15.3): pareado pela janela do Android, sem localização. -->
+    <uses-feature android:name="android.hardware.bluetooth_le" android:required="false" />
+    <uses-feature android:name="android.software.companion_device_setup" android:required="false" />
+    <uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30" />
+    <!-- Conexão direta (Android 11 ou menos): parear de novo se o pedal recusar sem pareamento. -->
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" android:maxSdkVersion="30" />
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+    <!-- Capa automática: busca o nome da música no iTunes ao renomear (só o nome sai do aparelho). -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:name=".TrakvionApplication"
+        android:allowBackup="true"
+        android:enableOnBackInvokedCallback="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Trakvion">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:screenOrientation="sensorLandscape"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- ID do app no AdMob (Etapa 5.1); vem do build.gradle (teste ou real). O anúncio também usa
+             a permissão INTERNET declarada acima. -->
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="${admobAppId}" />
+
+        <service
+            android:name=".playback.PlaybackService"
+            android:exported="false"
+            android:foregroundServiceType="mediaPlayback" />
+    </application>
+
+</manifest>

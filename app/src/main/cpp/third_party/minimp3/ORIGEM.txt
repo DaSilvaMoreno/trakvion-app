@@ -1,0 +1,3 @@
+minimp3 (decodificador de MP3), https://github.com/lieff/minimp3
+Commit afb604c06bc8beb145fecd42c0ceb5bda8795144, arquivos minimp3.h, minimp3_ex.h e LICENSE sem alteração.
+Licença CC0 1.0 (domínio público). Usado por engine/Mp3Stream.cpp para tocar MP3 direto, sem cópia WAV.

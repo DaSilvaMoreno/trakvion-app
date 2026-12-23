@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Usadas fora do Compose (janela e ícone). As cores da interface ficam em ui/theme/Color.kt. -->
+    <color name="trakvion_background">#FF050505</color>
+    <color name="trakvion_accent">#FF55DDA0</color>
+</resources>

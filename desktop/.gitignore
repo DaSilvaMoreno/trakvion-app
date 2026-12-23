@@ -1,0 +1,5 @@
+/build
+/.gradle
+/.kotlin
+*.log
+/native-libs-root

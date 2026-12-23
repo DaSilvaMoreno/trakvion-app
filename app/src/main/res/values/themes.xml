@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema da janela: evita o flash branco antes do Compose desenhar a interface. -->
+    <style name="Theme.Trakvion" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/trakvion_background</item>
+        <item name="android:colorAccent">@color/trakvion_accent</item>
+    </style>
+</resources>

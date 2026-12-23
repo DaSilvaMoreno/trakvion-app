@@ -1,0 +1,14 @@
+Leitura da voz guia do Trakvion: componentes de terceiros
+
+whisper.cpp e ggml (https://github.com/ggml-org/whisper.cpp), versão 1.9.5
+  Licença MIT, Copyright (c) 2023-2026 The ggml authors. Texto completo em LICENSE-whisper.cpp.txt.
+
+Modelo Whisper "base" (ggml-base-q8_0.bin)
+  Pesos do Whisper da OpenAI (https://github.com/openai/whisper), licença MIT, Copyright (c) 2022 OpenAI,
+  convertidos e quantizados pelo projeto whisper.cpp (https://huggingface.co/ggerganov/whisper.cpp).
+
+Silero VAD (ggml-silero-v6.2.0.bin)
+  Detector de voz do Silero (https://github.com/snakers4/silero-vad), licença MIT, Copyright (c) 2020-present
+  Silero Team, convertido para ggml pelo projeto whisper.cpp (https://huggingface.co/ggml-org/whisper-vad).
+
+Tudo roda no próprio computador, sem internet.

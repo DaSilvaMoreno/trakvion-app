@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Versão de teste (Etapa 5.0): nome próprio para conviver com a oficial no aparelho. -->
+    <string name="app_name">Trakvion Teste</string>
+</resources>

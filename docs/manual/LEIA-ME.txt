@@ -1,0 +1,41 @@
+TRAKVION — versão 1.0.0 (27/10/2026)
+=====================================
+
+Playback multitrack para tocar ao vivo: as faixas da música (click, guia, bateria, baixo...)
+tocam juntas e sincronizadas, com mixer, seções, loop, transpose e pedal MIDI.
+
+O que tem nesta pasta
+---------------------
+Trakvion-1.0.0.apk    App pronto para instalar (Android 8.0 ou mais novo, celular ou tablet).
+
+Como instalar
+-------------
+1. Copie o Trakvion-1.0.0.apk para o aparelho (cabo, Drive, WhatsApp...).
+2. Toque no arquivo e permita "instalar apps de fontes desconhecidas".
+3. Abra o Trakvion. O app usa a tela deitada (no celular, a tela do tablet em tamanho menor).
+
+Se o aparelho tem a versão de teste antiga ("Trakvion" de antes da 1.0), desinstale-a antes:
+as assinaturas são diferentes e o Android não instala por cima. A versão de teste nova se chama
+"Trakvion Teste" e pode ficar junto da 1.0.
+
+Primeiros passos
+----------------
+- Nova música: toque em "+ Nova música" e escolha as faixas (segure um arquivo para marcar
+  vários). WAV toca direto; MP3, FLAC, OGG, M4A e AAC são convertidos para WAV dentro do app
+  (o progresso aparece no EDITAR; cada faixa de 4 min leva alguns segundos). Os arquivos
+  originais não mudam.
+- EDITAR: capa, tom, BPM e compasso, buses, "Não transpor" e "Vai para o L (banda)" por faixa.
+- Linha do tempo: o "+" marca seções (Intro, Verso, Refrão...); tocar numa seção salta para ela
+  no tempo da música; o lápis ajusta início, fim e os fades.
+- Mixer: fader, S (solo), M (mudo) e TOM por faixa; à direita Loop, Fade, MET (metrônomo),
+  BUS, R/L (pan) e ∞ (seguir para a próxima ao terminar).
+- Tom: os botões − e + ao lado do BPM sobem ou descem um semitom.
+- Engrenagem: Metrônomo, Placa de áudio (saída e modo dividido: click/guia no L, música no R),
+  MIDI (pedal USB ou Bluetooth, botão "Aprender" em cada ação), fade e crossfade.
+
+Bom saber
+---------
+- A setlist fica no aparelho. Desinstalar o app apaga a setlist, as mixagens e os botões MIDI
+  aprendidos (os arquivos de áudio não são apagados).
+- As cópias WAV das faixas convertidas ocupam cerca de 10 MB por minuto de faixa; o EDITAR
+  mostra o espaço usado. Removendo a faixa ou a música, a cópia é apagada.

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Marca do Trakvion: quatro barras verticais representando faixas paralelas. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M39,46 L39,62"
+        android:strokeWidth="7"
+        android:strokeColor="#FF2FB67A"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M49,36 L49,72"
+        android:strokeWidth="7"
+        android:strokeColor="#FF55DDA0"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M59,41 L59,67"
+        android:strokeWidth="7"
+        android:strokeColor="#FF55DDA0"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M69,49 L69,59"
+        android:strokeWidth="7"
+        android:strokeColor="#FF2FB67A"
+        android:strokeLineCap="round" />
+</vector>

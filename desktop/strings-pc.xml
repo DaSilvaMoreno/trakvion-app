@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Textos do strings.xml do app Android que mudam na versão de PC (mesmo nome = substitui o
+     original). Assim nada fala de Android, tablet ou cabo OTG no Windows e no Mac. -->
+<resources>
+    <string name="midi_bt_hint">Ligue o pedal e deixe no modo de pareamento; escolha ele na busca do PC. Depois o app reconecta sozinho.</string>
+    <string name="midi_no_device">Nenhum pedal conectado. Pareie o pedal Bluetooth abaixo (ou ligue um pedal USB no PC): depois ele conecta sozinho.</string>
+    <string name="midi_unavailable">Este PC não tem MIDI.</string>
+    <string name="outputs_choose_auto">Automático (o PC escolhe)</string>
+    <string name="outputs_choose_missing_hint">Enquanto ela estiver desconectada, o som sai no automático (saída padrão do PC). Plugada de novo, o som volta para ela sozinho.</string>
+    <string name="outputs_no_usb">Nenhuma placa USB conectada. Ligue a placa no PC (ou use um driver ASIO): ela aparece aqui.</string>
+    <string name="outputs_channels">Canais informados pelo PC: %1$s</string>
+    <string name="outputs_probe_multi">O PC abriu %1$d saídas a %2$s: dá para separar em %3$s.</string>
+    <string name="outputs_probe_stereo">O PC abriu %1$d saídas (estéreo) a %2$s: tudo sai junto em 1-2.</string>
+    <string name="outputs_kind_speaker">Alto-falante do PC</string>
+    <string name="metronome_voices_unavailable">O leitor de texto do PC não tem esse idioma (instale a voz nas configurações do sistema). No lugar, toca o click.</string>
+    <string name="exclusion_not_seekable">o provedor do arquivo não permite leitura por posição (por exemplo, arquivo na nuvem); copie-o para o PC</string>
+    <string name="status_no_decoder">Sem decodificador neste PC</string>
+    <string name="setlist_save_failed_body">A última alteração não foi gravada. Verifique o espaço livre no PC.</string>
+    <string name="conversion_no_space_title">Sem espaço no PC</string>
+    <string name="permission_limit_body">A setlist usa %1$d dos %2$d arquivos que o PC permite manter acessíveis. Acima disso, faixas novas podem não abrir depois que o app for reiniciado.</string>
+    <string name="separate_dialog_body">Cada faixa marcada vira 4 faixas, já sincronizadas, no lugar dela: Bateria, Baixo, Outros e Vocais, com as mesmas configurações (volume, mudo, pan, bus, L/R e tom). A faixa original sai da lista; o arquivo dela não é apagado. As faixas são separadas uma de cada vez, neste computador e sem internet. Os 4 stems ocupam cerca de 200 MB por música de 5 minutos.</string>
+    <string name="analyze_dialog_body">A IA procura o BPM, as batidas, o compasso e as seções (intro, verso, refrão, ponte, solo…) das faixas marcadas, uma de cada vez, neste computador e sem internet. Use faixas com a música inteira (os 4 stems de uma separação contam como uma). Faixas ainda não separadas são separadas só para a análise, sem criar faixas. Com placa de vídeo leva cerca de 1 minuto por faixa; só com o processador, alguns minutos. Cada faixa ganha a própria revisão; nada muda na música até você revisar e aplicar.</string>
+</resources>
